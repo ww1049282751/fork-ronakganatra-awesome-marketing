@@ -140,6 +140,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 - [Please, Please Don’t A/B Test That](https://medium.com/@talraviv/please-please-dont-a-b-test-that-980a9630e4fb) (⭐)
 - [Why most analytics efforts fail](https://www.reforge.com/blog/why-most-analytics-efforts-fail)
 - [How to (Actually) Calculate CAC](https://andrewchen.com/how-to-actually-calculate-cac/)
+- [AdPack 320 Free DTC Ad Hooks Library](https://adpack.crisplo.com/ad-hooks-library) - 320 free performance-marketing opening hooks across 30 DTC verticals plus browser-local ROI/CPM calculators (no signup).
 - [How to Build and Optimize CTA Buttons That Convert](https://unbounce.com/conversion-rate-optimization/cta-buttons-that-convert/)
 - [Acquisition Channel Opportunities: Meta, Discord App Store, Spotify Podcasts](https://www.indiehackers.com/post/acquisition-channel-opportunities-meta-discord-app-store-spotify-podcasts-69c6459da0)
 - [How acquisition and retention work together](https://productled.com/blog/how-acquisition-and-retention-work-together/)
